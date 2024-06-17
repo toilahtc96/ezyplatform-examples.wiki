@@ -1,4 +1,4 @@
-# Hướng dẫn tạo 1 plugin qua nền tảng ABC
+# Hướng dẫn tạo 1 plugin qua nền tảng Ezyplatform
 
 ## Mục lục
 1. [Chuẩn bị](#chuẩn-bị)
@@ -17,7 +17,7 @@
 2. Tạo 1 database với thông tin datasource.
 3. Import dự án vào IDE và bắt đầu thực hiện phát triển
 ## Các lỗi có thể gặp trong khi phát triển plugin
-###Lỗi phổ biến hay gặp khi sử dụng Intelij là : [Lỗi không nhận biến path variable](https://youngmonkeys.org/ezyplatform/guides/fix-intellij-not-recognizing-path-variable?lang=vi) 
+### Lỗi phổ biến hay gặp khi sử dụng Intelij là : [Lỗi không nhận biến path variable](https://youngmonkeys.org/ezyplatform/guides/fix-intellij-not-recognizing-path-variable?lang=vi) 
 ## Tiến hành code
 Tham khảo cấu hình của một plugin theo link [Kiến trúc của một plugin](https://youngmonkeys.org/ezyplatform/guides/ezyplatform-structure?lang=vi)
 ## Kiểm tra và triển khai
